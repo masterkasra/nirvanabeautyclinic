@@ -57,6 +57,9 @@ button{cursor:pointer;background:none;border:0;padding:0}
 .container{width:min(var(--container),100% - 32px);margin-inline:auto}
 section{position:relative}
 .section{padding-block:clamp(72px,10vw,130px)}
+/* Off-screen sections skip layout and paint on first load; the browser sizes them
+   when they approach the viewport. Big win on the long home page. */
+main > section.section{content-visibility:auto;contain-intrinsic-size:auto 720px}
 
 /* ---------- type ---------- */
 .eyebrow{
@@ -99,18 +102,6 @@ section{position:relative}
   font-size:12.5px;font-weight:500;background:var(--lilac-100);color:var(--plum-700);white-space:nowrap
 }
 .chip svg{width:14px;height:14px}
-
-/* ---------- preloader ---------- */
-.preloader{
-  position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:var(--plum-900);
-  transition:opacity .8s var(--ease),visibility .8s;
-}
-.preloader.is-done{opacity:0;visibility:hidden}
-.preloader svg{width:120px;height:120px}
-.preloader .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s var(--ease) forwards}
-.preloader .draw:nth-child(2){animation-delay:.12s}
-.preloader .draw:nth-child(3){animation-delay:.24s}
-@keyframes draw{to{stroke-dashoffset:0}}
 
 /* ---------- header ---------- */
 .progress{position:fixed;top:0;inset-inline:0;height:2px;z-index:120;transform-origin:right;transform:scaleX(0);
@@ -224,6 +215,14 @@ section{position:relative}
 .scroll-cue span{width:22px;height:36px;border-radius:12px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);position:relative}
 .scroll-cue span::after{content:"";position:absolute;top:7px;left:50%;width:3px;height:7px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:cue 1.8s var(--ease) infinite}
 @keyframes cue{0%{opacity:0;transform:translate(-50%,0)}30%{opacity:1}100%{opacity:0;transform:translate(-50%,12px)}}
+
+/* Phones: the huge blurred aurora and blend layers cost seconds of raster time and
+   delay the first paint. The gradient background keeps the same look without them. */
+@media (max-width:900px){
+  .aurora,.grain{display:none}
+  .hero-logo svg{filter:none}
+  .hero-badge{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,255,255,.12)}
+}
 
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
@@ -510,7 +509,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
   .reveal{opacity:1;transform:none}
   .split .w{transform:none}
 }
-@media print{.header,.dock,.preloader,.progress,.marquee{display:none}.hero{min-height:auto;color:#000;background:none}}
+@media print{.header,.dock,.progress,.marquee{display:none}.hero{min-height:auto;color:#000;background:none}}
 
 /* =========================================================
    Multilingual additions — LTR (English), new sections

@@ -50,9 +50,6 @@ async function copy(text) {
   }
 }
 
-/* ---------- preloader ---------- */
-setTimeout(() => $('#preloader')?.classList.add('is-done'), reduced ? 0 : 1000);
-
 /* ---------- header / progress / dock ---------- */
 const header = $('#header'), progress = $('#progress'), dock = $('#dock');
 function onScroll() {
