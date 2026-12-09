@@ -16,7 +16,7 @@
 - Website languages: Persian, Arabic, English.
 - Opening hours: Saturday to Thursday 09:00–20:00; Friday 11:00–20:00
 - Map: https://maps.google.com/?q=36.3332453,59.5205726
-- Last updated: 2026-12-02 (prices below are the 2026 tariff)
+- Last updated: 2026-12-09 (prices below are the 2026 tariff)
 
 ## Treatments (English)
 - [Botox](https://nirvanabeautyclinic.ir/en/services/botox/): Smooths frown lines, forehead lines and crow’s feet — no surgery, no downtime. (Treatment time: 15–20 min; Downtime: None; Results last: 3–4 months; Sessions: 1 session)
@@ -96,6 +96,7 @@ Final cost depends on the area treated, the amount of product and the plan agree
 - [Home — English](https://nirvanabeautyclinic.ir/en/)
 - [صفحه اصلی — فارسی](https://nirvanabeautyclinic.ir/)
 - [الصفحة الرئيسية — العربية](https://nirvanabeautyclinic.ir/ar/)
+- [Prices — English](https://nirvanabeautyclinic.ir/en/prices/) · [تعرفه — فارسی](https://nirvanabeautyclinic.ir/prices/) · [الأسعار — العربية](https://nirvanabeautyclinic.ir/ar/prices/)
 - [Sitemap](https://nirvanabeautyclinic.ir/sitemap.xml)
 
 ## Articles
