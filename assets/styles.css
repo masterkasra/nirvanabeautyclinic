@@ -778,3 +778,12 @@ html[lang="en"] body{line-height:1.7}
   .ps-foot span{unicode-bidi:isolate}
   .ps-foot i{font-style:normal;color:#b9a3d9}
 }
+
+/* ---------- prices page ---------- */
+.price-table-wrap{overflow-x:auto;margin:0 0 28px;border-radius:22px;background:#fff;box-shadow:var(--shadow-sm)}
+.price-table{width:100%;border-collapse:collapse;font-size:15px}
+.price-table th,.price-table td{padding:14px 16px;text-align:start;border-bottom:1px solid rgba(30,16,41,.08);vertical-align:top}
+.price-table thead th{font-weight:600;color:var(--muted);font-size:13.5px}
+.price-table tbody tr:last-child>*{border-bottom:0}
+.price-table tbody th{font-weight:600}
+.price-table td:nth-child(2){white-space:nowrap;font-weight:600}
