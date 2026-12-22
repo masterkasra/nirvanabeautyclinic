@@ -21,7 +21,7 @@
 - Website languages: Persian, Arabic, English.
 - Opening hours: Saturday to Thursday 09:00–20:00; Friday 11:00–20:00
 - Map: https://maps.google.com/?q=36.3332453,59.5205726
-- Last updated: 2026-12-21 (prices below are the 2026 tariff)
+- Last updated: 2026-12-22 (prices below are the 2026 tariff)
 
 ## Treatments (English)
 - [Botox](https://nirvanabeautyclinic.ir/en/services/botox/): Smooths frown lines, forehead lines and crow’s feet — no surgery, no downtime. (Treatment time: 15–20 min; Downtime: None; Results last: 3–4 months; Sessions: 1 session)
@@ -76,14 +76,14 @@
 
 ## Prices (2026 tariff)
 Final cost depends on the area treated, the amount of product and the plan agreed after examination; these are the clinic's published starting prices.
-- Botox: 1,599,000 Toman (Yalda offer, valid until 2026-12-21)
-- Dermal fillers: 6,900,000 Toman (per 1 cc of Italian gel) (Yalda offer, valid until 2026-12-21)
-- Lip filler: 6,900,000 Toman (per 1 cc of Italian gel) (Yalda offer, valid until 2026-12-21)
+- Botox: 2,250,000 Toman
+- Dermal fillers: 9,700,000 Toman (per 1 cc of Italian gel)
+- Lip filler: 9,700,000 Toman (per 1 cc of Italian gel)
 - Thread lift: From 14,000,000 Toman
 - Plagen facial: From 2,000,000 Toman
-- Mesotherapy & mesoneedling: From 2,000,000 Toman (Yalda offer, valid until 2026-12-21)
-- PRP: 2,500,000 Toman (Yalda offer, valid until 2026-12-21)
-- HydraFacial: 1,500,000 Toman (Yalda offer, valid until 2026-12-21)
+- Mesotherapy & mesoneedling: From 2,800,000 Toman
+- PRP: 3,500,000 Toman
+- HydraFacial: 2,100,000 Toman
 - Laser hair removal: Full body 1,099,000 Toman
 - HIFU: From 5,000,000 Toman
 - Plasma jet & mole removal: From 500,000 Toman
@@ -91,8 +91,6 @@ Final cost depends on the area treated, the amount of product and the plan agree
 - Hair transplant: From 45,000,000 Toman
 - Eyebrow transplant: From 45,000,000 Toman
 - Blepharoplasty: From 18,000,000 Toman
-
-Yalda offer: the prices for Botox, HydraFacial, gel fillers, mesotherapy and PRP are valid only until Yalda night (21 December 2026). After Yalda these prices will rise by up to 40%.
 
 ## Booking & contact
 - WhatsApp (bookings, photo consultations): +989153215969
@@ -112,12 +110,12 @@ Yalda offer: the prices for Botox, HydraFacial, gel fillers, mesotherapy and PRP
 - [قیمت مزوتراپی مو و صورت در مشهد؛ تعداد جلسات و مراقبت‌ها](https://nirvanabeautyclinic.ir/blog/mesotherapy-mashhad-guide/): در کلینیک زیبایی نیروانا در مشهد، قیمت مزوتراپی از ۲۲ دسامبر ۲۰۲۶ از ۲٬۸۰۰٬۰۰۰ تومان شروع می‌شود و مبلغ نهایی به ناحیه و کوکتل انتخابی بستگی دارد؛ قیمت روز را در صفحه‌ی تعرفه ببینید. هر جلسه حدود ۳۰ دقیقه طول می‌کشد، معمولاً دوره‌ای ۳ تا ۶ جلسه‌ای با فاصله‌ی ۲ تا ۴ هفته برنامه‌ریزی می‌شود و قرمزی آن معمولاً ۱ تا ۲ روز می‌ماند.
 - [Mesotherapy price in Mashhad: hair and face, sessions and aftercare](https://nirvanabeautyclinic.ir/en/blog/mesotherapy-mashhad-guide/): At Nirvana Beauty Clinic in Mashhad, mesotherapy starts from 2,800,000 Toman from 22 December 2026, and the final amount depends on the area and the cocktail chosen; see the price list for the current tariff. A session takes about 30 minutes, a course of 3–6 sessions spaced 2–4 weeks apart is usually planned, and redness typically lasts 1–2 days.
 - [سعر الميزوثيرابي للشعر والوجه في مشهد: الجلسات والعناية](https://nirvanabeautyclinic.ir/ar/blog/mesotherapy-mashhad-guide/): في عيادة نيرفانا للتجميل في مشهد يبدأ سعر الميزوثيرابي من 2,800,000 تومان اعتبارًا من 22 ديسمبر 2026، ويعتمد المبلغ النهائي على المنطقة والكوكتيل المختار؛ راجع قائمة الأسعار للتعرفة الحالية. تستغرق الجلسة نحو 30 دقيقة، وتُخطط عادةً دورة من 3 إلى 6 جلسات بفاصل أسبوعين إلى أربعة أسابيع، ويستمر الاحمرار عادةً يومًا أو يومين.
-- [قیمت بوتاکس در مشهد؛ ماندگاری، نواحی تزریق و مراقبت‌ها](https://nirvanabeautyclinic.ir/blog/botox-mashhad-guide/): در کلینیک زیبایی نیروانا در مشهد، قیمت تزریق بوتاکس تا شب یلدا (۳۰ آذر ۱۴۰۵، ۲۱ دسامبر ۲۰۲۶) ۱٬۵۹۹٬۰۰۰ تومان و از ۲۲ دسامبر ۲۰۲۶، ۲٬۲۳۸٬۶۰۰ تومان است. جلسه ۱۵ تا ۲۰ دقیقه طول می‌کشد، دوران نقاهت ندارد، اثر آن طی چند روز تا یک هفته ظاهر و حدود دو هفته بعد کامل می‌شود و معمولاً ۳ تا ۴ ماه می‌ماند.
-- [Botox price in Mashhad: how long it lasts, treatment areas and aftercare](https://nirvanabeautyclinic.ir/en/blog/botox-mashhad-guide/): At Nirvana Beauty Clinic in Mashhad, Botox costs 1,599,000 Toman until Yalda night (21 December 2026) and 2,238,600 Toman from 22 December 2026. A session takes 15–20 minutes with no downtime; results appear within a few days to a week, are complete at around two weeks, and typically last 3–4 months.
-- [حقن البوتوكس في مشهد: السعر ومدة بقاء النتيجة ومناطق الحقن والعناية](https://nirvanabeautyclinic.ir/ar/blog/botox-mashhad-guide/): في عيادة نيرفانا للتجميل في مشهد، سعر حقن البوتوكس 1,599,000 تومان حتى ليلة يلدا (21 ديسمبر 2026)، و2,238,600 تومان من 22 ديسمبر 2026. وتستغرق الجلسة 15 إلى 20 دقيقة دون فترة نقاهة، وتظهر النتيجة خلال أيام إلى أسبوع وتكتمل بعد نحو أسبوعين، وتدوم عادةً 3 إلى 4 أشهر.
-- [قیمت ژل لب در مشهد؛ هزینه هر سی‌سی، ماندگاری و مراقبت‌ها](https://nirvanabeautyclinic.ir/blog/lip-filler-price-mashhad-guide/): در کلینیک زیبایی نیروانا در مشهد، قیمت تزریق ژل لب بر اساس هر ۱ سی‌سی ژل ایتالیایی محاسبه می‌شود: تا شب یلدا (۳۰ آذر ۱۴۰۵، ۲۱ دسامبر ۲۰۲۶) هر سی‌سی ۶٬۹۰۰٬۰۰۰ تومان و از ۲۲ دسامبر ۲۰۲۶ هر سی‌سی ۹٬۶۶۰٬۰۰۰ تومان. حجم موردنیاز هر فرد بعد از معاینه مشخص می‌شود، جلسه حدود ۳۰ دقیقه طول می‌کشد و ماندگاری معمولاً ۶ تا ۱۲ ماه است.
-- [Lip filler price in Mashhad: cost per cc, how long it lasts and aftercare](https://nirvanabeautyclinic.ir/en/blog/lip-filler-price-mashhad-guide/): At Nirvana Beauty Clinic in Mashhad, lip filler is priced per 1 cc of Italian gel: 6,900,000 Toman per cc until Yalda night (21 December 2026), and 9,660,000 Toman per cc from 22 December 2026. The volume you need is decided after examination, a session takes about 30 minutes, and results usually last 6–12 months.
-- [سعر فيلر الشفاه في مشهد: تكلفة كل سي سي ومدة بقائه والعناية بعده](https://nirvanabeautyclinic.ir/ar/blog/lip-filler-price-mashhad-guide/): في عيادة نيرفانا للتجميل في مشهد يُحسب سعر فيلر الشفاه لكل 1 سي سي من الجل الإيطالي: 6,900,000 تومان لكل سي سي حتى ليلة يلدا (21 ديسمبر 2026)، و9,660,000 تومان لكل سي سي من 22 ديسمبر 2026. ويُحدَّد الحجم الذي تحتاجينه بعد الفحص، وتستغرق الجلسة نحو 30 دقيقة، وتدوم النتيجة عادةً 6 إلى 12 شهرًا.
+- [قیمت بوتاکس در مشهد؛ ماندگاری، نواحی تزریق و مراقبت‌ها](https://nirvanabeautyclinic.ir/blog/botox-mashhad-guide/): در کلینیک زیبایی نیروانا در مشهد، قیمت تزریق بوتاکس ۲٬۲۵۰٬۰۰۰ تومان است. جلسه ۱۵ تا ۲۰ دقیقه طول می‌کشد، دوران نقاهت ندارد، اثر آن طی چند روز تا یک هفته ظاهر و حدود دو هفته بعد کامل می‌شود و معمولاً ۳ تا ۴ ماه می‌ماند.
+- [Botox price in Mashhad: how long it lasts, treatment areas and aftercare](https://nirvanabeautyclinic.ir/en/blog/botox-mashhad-guide/): At Nirvana Beauty Clinic in Mashhad, Botox costs 2,250,000 Toman. A session takes 15–20 minutes with no downtime; results appear within a few days to a week, are complete at around two weeks, and typically last 3–4 months.
+- [حقن البوتوكس في مشهد: السعر ومدة بقاء النتيجة ومناطق الحقن والعناية](https://nirvanabeautyclinic.ir/ar/blog/botox-mashhad-guide/): في عيادة نيرفانا للتجميل في مشهد، سعر حقن البوتوكس 2,250,000 تومان. وتستغرق الجلسة 15 إلى 20 دقيقة دون فترة نقاهة، وتظهر النتيجة خلال أيام إلى أسبوع وتكتمل بعد نحو أسبوعين، وتدوم عادةً 3 إلى 4 أشهر.
+- [قیمت ژل لب در مشهد؛ هزینه هر سی‌سی، ماندگاری و مراقبت‌ها](https://nirvanabeautyclinic.ir/blog/lip-filler-price-mashhad-guide/): در کلینیک زیبایی نیروانا در مشهد، قیمت تزریق ژل لب بر اساس هر ۱ سی‌سی ژل ایتالیایی محاسبه می‌شود: هر سی‌سی ۹٬۷۰۰٬۰۰۰ تومان. حجم موردنیاز هر فرد بعد از معاینه مشخص می‌شود، جلسه حدود ۳۰ دقیقه طول می‌کشد و ماندگاری معمولاً ۶ تا ۱۲ ماه است.
+- [Lip filler price in Mashhad: cost per cc, how long it lasts and aftercare](https://nirvanabeautyclinic.ir/en/blog/lip-filler-price-mashhad-guide/): At Nirvana Beauty Clinic in Mashhad, lip filler is priced per 1 cc of Italian gel: 9,700,000 Toman per cc. The volume you need is decided after examination, a session takes about 30 minutes, and results usually last 6–12 months.
+- [سعر فيلر الشفاه في مشهد: تكلفة كل سي سي ومدة بقائه والعناية بعده](https://nirvanabeautyclinic.ir/ar/blog/lip-filler-price-mashhad-guide/): في عيادة نيرفانا للتجميل في مشهد يُحسب سعر فيلر الشفاه لكل 1 سي سي من الجل الإيطالي: 9,700,000 تومان لكل سي سي. ويُحدَّد الحجم الذي تحتاجينه بعد الفحص، وتستغرق الجلسة نحو 30 دقيقة، وتدوم النتيجة عادةً 6 إلى 12 شهرًا.
 - [لیزر سوپرانو تیتانیوم در مشهد؛ قیمت فول‌بادی، تعداد جلسات و مراقبت‌ها](https://nirvanabeautyclinic.ir/blog/soprano-titanium-laser-mashhad-guide/): در کلینیک زیبایی نیروانا در مشهد، لیزر موهای زائد با دستگاه آلما سوپرانو تیتانیوم ۲۰۲۶ انجام می‌شود؛ دستگاهی با سه طول موج ۷۵۵، ۸۱۰ و ۱۰۶۴ نانومتر و خنک‌کننده‌ی سطح پوست. در تعرفه‌ی ۱۴۰۵ کلینیک، شروع قیمت لیزر فول‌بادی ۱٬۰۹۹٬۰۰۰ تومان است و معمولاً ۶ تا ۸ جلسه با فاصله‌ی ۴ تا ۸ هفته لازم است. هزینه‌ی دقیق بعد از معاینه و مشخص شدن ناحیه‌ها اعلام می‌شود.
 - [Soprano Titanium laser hair removal in Mashhad: full-body price, sessions and aftercare](https://nirvanabeautyclinic.ir/en/blog/soprano-titanium-laser-mashhad-guide/): At Nirvana Beauty Clinic in Mashhad, laser hair removal is performed with an Alma Soprano Titanium 2026 — three wavelengths (755, 810 and 1064 nm) with skin-surface cooling. In the clinic’s 2026 tariff the full-body starting price is 1,099,000 Toman, and 6–8 sessions spaced 4–8 weeks apart are usually needed. Your exact cost is confirmed after examination and once the areas are agreed.
 - [إزالة الشعر بليزر سوبرانو تيتانيوم في مشهد: سعر الجسم كاملًا وعدد الجلسات والعناية](https://nirvanabeautyclinic.ir/ar/blog/soprano-titanium-laser-mashhad-guide/): في عيادة نيرفانا للتجميل في مشهد تُجرى إزالة الشعر بالليزر بجهاز ألما سوبرانو تيتانيوم 2026 بثلاثة أطوال موجية (755 و810 و1064 نانومتر) مع تبريد لسطح الجلد. في تعرفة العيادة لعام 2026 يبدأ سعر الجسم كاملًا من 1,099,000 تومان، وتلزم عادةً 6 إلى 8 جلسات بفاصل 4 إلى 8 أسابيع. وتُحدَّد التكلفة الدقيقة بعد الفحص والاتفاق على المناطق.
